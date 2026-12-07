@@ -1,0 +1,131 @@
+
+====================================================
+          GIT FUNDAMENTALS PRACTICE QUESTIONS
+====================================================
+
+QUESTION 1: GIT CONFIGURATION AND COMMIT HISTORY
+
+# Initialize the fleetTrackerApp repository
+git init
+
+# Set developer name and email globally
+git config --global user.name "Tunde"
+git config --global user.email "tunde@gmail.com"
+
+# Stage the Python file
+git add routeHelper.py
+
+# Commit the staged file
+git commit -m "Initial commit"
+
+# Display saved commit history
+git log
+
+EXPLANATION:
+Git requests the developer's name and email to identify
+who makes each commit.
+
+The --global option saves the developer's details for
+all Git repositories on that computer.
+
+The git log command displays the saved commit history.
+
+
+====================================================
+QUESTION 2: GIT STAGING AREA AND UNCOMMITTED CHANGES
+====================================================
+
+# Initialize the posApp repository
+git init
+
+# Create and edit receiptCalc.py
+# Create scratchNotes.txt
+
+# Stage receiptCalc.py
+git add receiptCalc.py
+
+# Edit receiptCalc.py again after staging
+
+# Check the current Git status
+git status
+
+EXPLANATION:
+
+1. receiptCalc.py (FIRST EDIT)
+   This version is saved in the staging area.
+
+2. receiptCalc.py (SECOND EDIT)
+   This edit is only in the working directory.
+   It has not been staged.
+
+3. scratchNotes.txt
+   This file is also only in the working directory.
+   It has not been staged.
+
+# Commit after power returns
+git commit -m "Save staged receipt calculator"
+
+# Stage all remaining changes
+git add receiptCalc.py scratchNotes.txt
+
+# Commit all remaining changes
+git commit -m "Save latest receipt changes and scratch notes"
+
+# Display commit history
+git log
+
+# Check repository status
+git status
+
+
+====================================================
+IMPORTANT GIT COMMANDS
+====================================================
+
+git init
+Creates a new Git repository.
+
+git config --global user.name "Tunde"
+Sets the developer's name.
+
+git config --global user.email "tunde@gmail.com"
+Sets the developer's email.
+
+git add filename
+Stages a file.
+
+git add .
+Stages all changes in the current directory.
+
+git commit -m "message"
+Saves staged changes.
+
+git status
+Shows staged and unstaged changes.
+
+git log
+Displays saved commit history.
+
+
+====================================================
+CONCLUSION
+====================================================
+
+Git has three important areas:
+
+1. Working Directory:
+   Where developers create and edit files.
+
+2. Staging Area:
+   Where developers prepare changes before committing.
+
+3. Repository:
+   Where Git permanently records committed snapshots.
+
+Remember:
+Changes must be staged using git add before they
+can be included in a commit.
+
+====================================================
+                 END OF ASSIGNMENT
+====================================================
